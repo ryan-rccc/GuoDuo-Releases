@@ -1,6 +1,6 @@
 {
-  "version": "1.5.71",
-  "build": "127",
-  "tag": "v1.5.71-custom",
-  "notes": "## Redreel v1.5.71 (127)\n\n- **更新检查与公告通道加固**：优先直读自有 GitHub Pages 静态源（零 API 限流），原 GitHub API 自动兜底。\n- **「关于 Redreel」精简**：移除界面上的上游参考库展示，页面更清爽。"
+  "version": "1.5.72",
+  "build": "128",
+  "tag": "v1.5.72-custom",
+  "notes": "## Redreel v1.5.72 (128)\n\n- **混合 Ad Hoc OTA 升级**：版本检查、清单与公告改为优先直读国内 ECS 静态源（免梯子秒开、零缓存延迟），.ipa 大包仍在 GitHub Releases，GitHub Pages 自动热备。"
 }
