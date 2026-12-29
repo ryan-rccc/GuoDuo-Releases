@@ -1,0 +1,6 @@
+{
+  "version": "1.5.71",
+  "build": "127",
+  "tag": "v1.5.71-custom",
+  "notes": "## Redreel v1.5.71 (127)\n\n- **更新检查与公告通道加固**：优先直读自有 GitHub Pages 静态源（零 API 限流），原 GitHub API 自动兜底。\n- **「关于 Redreel」精简**：移除界面上的上游参考库展示，页面更清爽。"
+}
